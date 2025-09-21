@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:meera/constants/app_theme.dart';
-import 'package:meera/features/shell/home_screen.dart';
 
 class PhoneFrame extends StatelessWidget {
-  const PhoneFrame({super.key});
+  final Widget child;
+  const PhoneFrame({super.key, required this.child});
 
   @override
   Widget build(BuildContext context) {
@@ -14,7 +14,7 @@ class PhoneFrame extends StatelessWidget {
           padding: const EdgeInsets.all(12.0),
           child: ClipRRect(
             borderRadius: BorderRadius.circular(40),
-            child: const HomeScreen(),
+            child: child,
           ),
         ),
       ),

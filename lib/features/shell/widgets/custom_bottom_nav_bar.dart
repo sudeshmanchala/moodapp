@@ -56,15 +56,8 @@ class CustomBottomNavBar extends StatelessWidget {
         child: Container(
           height: 75,
           decoration: BoxDecoration(
-            color: AppTheme.cardColor,
+            color: Colors.transparent,
             borderRadius: BorderRadius.circular(24),
-            boxShadow: [
-              BoxShadow(
-                color: Colors.black.withAlpha(10),
-                spreadRadius: 2,
-                blurRadius: 10,
-              ),
-            ],
           ),
           child: Stack(
             children: [

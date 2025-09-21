@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:meera/constants/app_theme.dart';
+import 'package:meera/features/shell/home_screen.dart';
 import 'package:meera/widgets/phone_frame.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'l10n/app_localizations.dart';
@@ -37,7 +38,7 @@ class MyApp extends StatelessWidget {
             Locale('ta', ''),
             Locale('te', ''),
           ],
-          home: const PhoneFrame(),
+          home: const PhoneFrame(child: HomeScreen()),
         );
       },
     );

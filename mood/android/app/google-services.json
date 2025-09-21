@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "637918829753",
+    "project_id": "moodtrackerhack",
+    "storage_bucket": "moodtrackerhack.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:637918829753:android:bc792a82ab3f5b5e974f68",
+        "android_client_info": {
+          "package_name": "com.example.mood"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7Bf6vIr2aLgrg6lj8N9c4xLFLKmjm7E8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
